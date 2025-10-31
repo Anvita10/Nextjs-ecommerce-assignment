@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Mouse",
+    "slug": "wireless-mouse",
+    "description": "Comfortable ergonomic mouse with 2.4GHz connection.",
+    "price": 899,
+    "category": "Accessories",
+    "inventory": 25,
+    "lastUpdated": "2025-10-29T18:00:00Z"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "slug": "mechanical-keyboard",
+    "description": "RGB backlit mechanical keyboard with blue switches.",
+    "price": 3499,
+    "category": "Accessories",
+    "inventory": 10,
+    "lastUpdated": "2025-10-29T18:00:00Z"
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "slug": "bluetooth-speaker",
+    "price": "1599",
+    "description": "Portable 10W speaker with rich bass",
+    "id": "1761838894305",
+    "category": "General",
+    "inventory": 10,
+    "lastUpdated": "2025-10-30T15:41:36.088Z"
+  },
+  {
+    "name": "Apple watch",
+    "slug": "apple-watch",
+    "description": "modern look",
+    "category": "electronic",
+    "price": 30000,
+    "inventory": 50,
+    "id": "1761839153968",
+    "lastUpdated": "2025-10-30T15:45:53.968Z"
+  },
+  {
+    "name": "Refrigerator",
+    "slug": "refrigerator",
+    "description": "single door",
+    "category": "electronic",
+    "price": 500000,
+    "inventory": 10,
+    "id": "1761840617438",
+    "lastUpdated": "2025-10-30T16:10:17.438Z"
+  },
+  {
+    "name": "Shoes",
+    "slug": "shoes",
+    "description": "sleek and stylish",
+    "category": "accessories",
+    "price": 200,
+    "inventory": 100,
+    "id": "1761841751985",
+    "lastUpdated": "2025-10-30T16:29:11.985Z"
+  }
+]
