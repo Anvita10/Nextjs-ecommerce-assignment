@@ -2,7 +2,7 @@
 
 **Project:** Next.js E-Commerce (App Router)  
 **Author:** Anvita Jain  
-**Date:** (Add your submission date)
+
 
 ---
 
@@ -103,14 +103,6 @@ Then open [http://localhost:3000](http://localhost:3000)
 - Product pages auto-refresh after 60s (ISR)
 - Home Page supports instant client-side filtering
 
----
-
-## 📸 Suggested Screenshots
-
-1. Home Page (with search)
-2. Product Detail (ISR)
-3. Dashboard (SSR)
-4. Admin Panel (CSR)
 
 ---
 
